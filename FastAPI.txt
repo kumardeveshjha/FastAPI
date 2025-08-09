@@ -1,0 +1,53 @@
+
+
+## Path Parameters 
+Path parameters are dynaic are dynamic segment of a URL path used to identify a specific resource. 
+
+Path() function which is found in the FastAPI 
+This Function in FastAPI is used to provide metadata,validation rules, and documentation hints for path parameters in your API endpoints.
+-- You can enhance path variable readability and data validation 
+
+ HTTP Status Code: Are 3 -digit numbers returned by a web server (like FastAPI) to indicate the result of a client's request.
+
+ 200
+ 300
+ 400
+ 500
+  
+
+
+  ##      Querry Parameters: 
+   -- Key-value pair to the end of the URL, used to pass additional data
+   -- Typically employed for operations like filtering, sorting, searching, and pagination without altering the endpoints path itself.
+
+   /patients?city=Delhi&sort_by = age 
+   
+
+## Pydantic : Data Validation Library 
+-- It is a library which is used to validate the data when we write any API 
+-- Why we need pydantic: Because manual validation can not resolve evry case and while updated and 
+   and code rewritting
+   
+-- install:: pip install pydantic 
+
+-- Pydantic not only provides the data validation but also provides some of the features like 
+   convert the data 
+
+-- We inherit the basemodel and import it from the pydantic library
+-- ehy we need the list and dict as imported data parameters from typing module
+
+** Because two level data validation can be done 
+** Use when we need the two level data validation 
+
+-- Required and optional fields 
+-- using the 'optional' from typing module
+
+
+#Pydantic data validation 
+-- There are three ways to do so 
+1. EmailStr from the pydantic
+
+
+
+
+

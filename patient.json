@@ -1,0 +1,55 @@
+ {
+   "P001":{
+
+      "firstName": "Emily",
+      "lastName": "Johnson",
+      "maidenName": "Smith",
+      "age": 28,
+      "gender": "female",
+      "bmi":"7.8",
+      "bloodGroup": "O-",
+      "height": 193.24,
+      "weight": 63.16,
+      "eyeColor": "Green",
+      "hair": {
+        "color": "Brown",
+        "type": "Curly"
+      }
+    },
+    "POO2":
+    {
+      "id": "P002",
+      "firstName": "Michael",
+      "lastName": "Williams",
+      "maidenName": "",
+      "age": 35,
+      "gender": "male",
+      "bmi": "12.6",
+      "bloodGroup": "B+",
+      "height": 186.22,
+      "weight": 76.32,
+      "eyeColor": "Red",
+      "hair": {
+        "color": "Green",
+        "type": "Straight"
+      }
+    },
+    "P003":
+     {
+      "id": "P003",
+      "firstName": "Devesh",
+      "lastName": "Jha",
+      "maidenName": "Kumar",
+      "age": 24,
+      "gender": "male",
+      "bmi":"15",
+      "bloodGroup": "B+",
+      "height": 186.22,
+      "weight": 76.32,
+      "eyeColor": "Black",
+      "hair": {
+        "color": "Black",
+        "type": "Straight"
+      }
+    }
+}
