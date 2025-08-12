@@ -48,6 +48,11 @@ This Function in FastAPI is used to provide metadata,validation rules, and docum
 1. EmailStr from the pydantic
 
 
+## Advance level data validation 
+-- Using Field we can provide advance level custom data validation 
+-- Another purpose of Field is to attach Metadata like when you use documentaion 
+-- Useful (combo = Anotated + Field)
 
+## IMPORTANAT FEATURE OF Pydantic
 
 
